@@ -13,6 +13,7 @@ with open('file_name.json', 'w') as f:
 ```python
 df.to_json(r'file_name.json')
 ```
+Note: set param orient to 'index' will encode the df row wise, default for Series is 'index', default for df is 'columns'
 
 **json file `file_name.json` save to python dictionary `dict`**
 ```python
