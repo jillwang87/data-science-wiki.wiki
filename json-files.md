@@ -8,6 +8,11 @@ import json
 with open('file_name.json', 'w') as f:
     json.dump(dict, f)
 ```
+**json file `file_name.json` save to python dictionary `dict`**
+```python
+with open('file_name.json') as f: 
+    dict = json.load(f) 
+```
 
 **read json file 'file_name.json' and create a pandas dataframe `df`**
 ```python
