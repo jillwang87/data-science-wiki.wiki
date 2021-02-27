@@ -11,7 +11,7 @@ with open('file_name.json', 'w') as f:
 
 **pandas data frame `df` write to json file `file_name.json`**
 ```python
-df.to_json(r'file_name.json')
+df.to_json('file_name.json')
 ```
 Note: set param orient to 'index' will encode the df row wise, default for Series is 'index', default for DataFrame is 'columns'
 
