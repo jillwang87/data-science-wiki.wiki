@@ -1,5 +1,26 @@
-**python dictionary 'dict' write to json file 'file_name.json'** 
+All code below requires the built-in package `json`,
+```python
+import json
+```
+
+**python dictionary `dict` write to json file `file_name.json`** 
 ```python
 with open('file_name.json', 'w') as f:
     json.dump(dict, f)
+```
+
+**read json file 'file_name.json' and create a pandas dataframe `df`**
+```python
+with open('file_name.json') as f:
+    df = pd.read_json(f)
+```
+Note: 'r', the read-only mode is the default mode of `open()`
+
+**read more than one json file in directory 'data' and create a pandas dataframe `df`**
+```python
+files_path = list(map(lambda file_name: 'data/' + file_name, listdir('data')))
+df = pd.DataFrame([]) # initialize df
+for file_path in files_path: 
+    with open(file_path) as f:
+        df = df.append(pd.read_json(f), ignore_index=True) # ignore index append new json file with unique index
 ```
