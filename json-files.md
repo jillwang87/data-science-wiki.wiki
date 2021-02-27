@@ -23,6 +23,7 @@ Note: 'r', the read-only mode is the default mode of `open()`
 
 **read more than one json file in directory 'data' and create a pandas dataframe `df`**
 ```python
+from os import listdir
 files_path = list(map(lambda file_name: 'data/' + file_name, listdir('data')))
 df = pd.DataFrame([]) # initialize df
 for file_path in files_path: 
