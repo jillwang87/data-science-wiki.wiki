@@ -1,7 +1,13 @@
+# Read First
 All code below requires the built-in package `json`,
 ```python
 import json
 ```
+All file path string is recommended to have a prefix `r` to utilize the benefit of a raw string and the use of different rules for interpreting backslash escape sequences.
+```python
+r'file_name.json
+```
+# Write
 
 **python dictionary `dict` write to json file `file_name.json`** 
 ```python
@@ -14,6 +20,8 @@ with open('file_name.json', 'w') as f:
 df.to_json('file_name.json')
 ```
 Note: set param orient to 'index' will encode the df row wise, default for Series is 'index', default for DataFrame is 'columns'
+
+# Read
 
 **json file `file_name.json` save to python dictionary `dict`**
 ```python
