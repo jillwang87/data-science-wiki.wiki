@@ -7,6 +7,10 @@ import pandas as pd
 ```python
 df.loc[0]
 ```
+**inspect rows with NA values**
+```python
+df[df.isnull().any(axis=1)]
+```
 
 **drop NA**
 ```python
