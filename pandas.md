@@ -8,3 +8,10 @@ import pandas as pd
 df.loc[0]
 ```
 
+**drop NA**
+```python
+df.dropna()
+```
+Note: axis = {0 or 'index', 1 or 'columns' where default is 0  
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; how = {'any', 'all'}  where default is 'any' 
+
