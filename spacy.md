@@ -1,15 +1,19 @@
-**NLP**
-* Named Entity Recognition (NER)
-* Part-of-Speech Tagging (POS)
-* Syntactic Parsing
-* Text Categorization
-* Co-reference Resolution
-* Machine Translation
+**Spacy Containers**
+* Doc
+* DocBin
+* Example
+* Language
+* Lexeme
+* Span
+* SpanGroup 
+* Token
 
-**NLU**
-* Relation Extraction
-* Paraphrasing
-* Semantic Parsing
-* Sentiment Analysis
-* Question and Answering
-* Summarization
+
+
+
+
+
+
+
+Source: Mattingly, William. Introduction to spaCy 3, 2021 (1st ed.). spacy.pythonhumanities.com.
+
