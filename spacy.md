@@ -82,7 +82,7 @@ doc2 = nlp("Fast food tastes very good.")
 print(doc1, "<->", doc2, doc1.similarity(doc2))
 ```
 
-# Similarity of two tokens (words)
+**Similarity of two tokens (words)**
 ```python
 french_fries = doc1[2:4]
 burgers = doc1[5]
