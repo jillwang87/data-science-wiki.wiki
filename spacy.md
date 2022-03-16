@@ -17,7 +17,11 @@ doc = nlp(text)
 ```
 
 # **Token**
-
+**Accessing tokens within doc**
+```
+for token in doc:
+  print(token)
+```
 
 
 
