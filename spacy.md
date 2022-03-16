@@ -60,6 +60,16 @@ from spacy import displacy
 displacy.render(doc, style="ent")
 ```
 
+# Word Vectors
+```python
+your_word = "dog"
+
+ms = nlp.vocab.vectors.most_similar(
+    np.asarray([nlp.vocab.vectors[nlp.vocab.strings[your_word]]]), n=10)
+words = [nlp.vocab.strings[w] for w in ms[0][0]]
+distances = ms[2]
+print(words)
+```
 
 
 Source: Mattingly, William. Introduction to spaCy 3, 2021 (1st ed.). spacy.pythonhumanities.com.
