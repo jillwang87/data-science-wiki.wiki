@@ -19,7 +19,7 @@ sent1 = list(doc.sents)[0] # sents attribute is a generator
 
 ```python
 import spacy
-nlp = spacy.load("en_core_web_sm")  #Load the small English model
+nlp = spacy.load("en_core_web_sm")  #Load the small English model, load > en_core_web_md if want to access word vector for machine learning
 doc = nlp(text)
 ```
 
