@@ -36,11 +36,11 @@ for token in doc:
 * .right_edge [The rightmost token of this token’s syntactic descendants.]
 * .ent_type_ [Named entity type.]
 * .ent_iob_ [IOB code of named entity tag. “B” means the token begins an entity, “I” means it is inside an entity, “O” means it is outside an entity, and "" means no entity tag is set.]
-* .lemma_
-* .morph
-* .pos_
-* .dep_
-* .lang_
+* .lemma_ [Base form of the token, with no inflectional suffixes.]
+* .morph [Morphological analysis]
+* .pos_ [Coarse-grained part-of-speech from the Universal POS tag set.]
+* .dep_ [Syntactic dependency relation.]
+* .lang_ [Language of the parent document’s vocabulary.]
 
 
 
