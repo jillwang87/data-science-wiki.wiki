@@ -29,6 +29,18 @@ doc = nlp(text)
 for token in doc:
     print(token)
 ```
+**Token Attributes**
+* .text -> Verbatim text content. 
+* .head -> 
+* .left_edge
+* .right_edge
+* .ent_type_
+* .iob_
+* .lemma_
+* .morph
+* .pos_
+* .dep_
+* .lang_
 
 
 
