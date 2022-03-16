@@ -1,4 +1,4 @@
-**Spacy Containers**
+# **Spacy Containers**
 * Doc
 * DocBin
 * Example
@@ -8,7 +8,7 @@
 * SpanGroup 
 * Token
 
-**Doc**
+# **Doc**
 
 ```
 import spacy
@@ -16,7 +16,7 @@ nlp = spacy.load("en_core_web_sm")  #Load the small English model
 doc = nlp(text)
 ```
 
-**Token**
+# **Token**
 
 
 
