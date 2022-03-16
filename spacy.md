@@ -27,7 +27,7 @@ doc = nlp(text)
 **Accessing tokens within doc**
 ```python
 for token in doc:
-    print(token)
+    print (token.text, token.pos_, token.dep_)
 ```
 **Token Attributes**
 * .text [Verbatim text content.]
@@ -42,7 +42,11 @@ for token in doc:
 * .dep_ [Syntactic dependency relation.]
 * .lang_ [Language of the parent document’s vocabulary.]
 
-
+# Named Entity Recognition
+```python
+for ent in doc.ents:
+    print (ent.text, ent.label_)
+```
 
 
 
