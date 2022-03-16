@@ -42,10 +42,22 @@ for token in doc:
 * .dep_ [Syntactic dependency relation.]
 * .lang_ [Language of the parent document’s vocabulary.]
 
+Visual
+```python
+from spacy import displacy
+displacy.render(sentence1, style="dep")
+```
+
+
 # Named Entity Recognition
 ```python
 for ent in doc.ents:
     print (ent.text, ent.label_)
+```
+Visual
+```python
+from spacy import displacy
+displacy.render(doc, style="ent")
 ```
 
 
