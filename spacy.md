@@ -30,12 +30,12 @@ for token in doc:
     print(token)
 ```
 **Token Attributes**
-* .text -> Verbatim text content. 
-* .head -> 
-* .left_edge
-* .right_edge
-* .ent_type_
-* .iob_
+* .text [Verbatim text content.]
+* .head [The syntactic parent, or “governor”, of this token.]
+* .left_edge [The leftmost token of this token’s syntactic descendants.]
+* .right_edge [The rightmost token of this token’s syntactic descendants.]
+* .ent_type_ [Named entity type.]
+* .ent_iob_ [IOB code of named entity tag. “B” means the token begins an entity, “I” means it is inside an entity, “O” means it is outside an entity, and "" means no entity tag is set.]
 * .lemma_
 * .morph
 * .pos_
