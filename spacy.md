@@ -92,20 +92,20 @@ print(french_fries, "<->", burgers, french_fries.similarity(burgers))
 # Pipelines
 **Attribute Rulers**
 * Dependency Parser
-*     EntityLinker
-*     EntityRecognizer
-*     EntityRuler
-*     Lemmatizer
-*     Morpholog
-*     SentenceRecognizer
-*     Sentencizer
-*     SpanCategorizer
-*     Tagger
-*     TextCategorizer
-*     Tok2Vec
-*     Tokenizer
-*     TrainablePipe
-*     Transformer
+* EntityLinker
+* EntityRecognizer
+* EntityRuler
+* Lemmatizer
+* Morpholog
+* SentenceRecognizer
+* Sentencizer
+* SpanCategorizer
+* Tagger
+* TextCategorizer
+* Tok2Vec
+* Tokenizer
+* TrainablePipe
+* Transformer
 
 ```python
 nlp = spacy.blank("en")
