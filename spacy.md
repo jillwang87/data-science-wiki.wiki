@@ -91,7 +91,7 @@ print(french_fries, "<->", burgers, french_fries.similarity(burgers))
 
 # Pipelines
 **Attribute Rulers**
-*     Dependency Parser
+* Dependency Parser
 *     EntityLinker
 *     EntityRecognizer
 *     EntityRuler
