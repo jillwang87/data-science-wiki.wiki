@@ -9,9 +9,9 @@
 * Token
 
 **Doc**
-`import spacy`
-`nlp = spacy.load("en_core_web_sm")  #Load the small English model` 
-`doc = nlp(text)`
+`import spacy
+nlp = spacy.load("en_core_web_sm")  #Load the small English model
+doc = nlp(text)`
 
 
 
