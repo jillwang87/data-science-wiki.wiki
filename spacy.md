@@ -62,7 +62,7 @@ displacy.render(doc, style="ent")
 
 # Word Vectors
 ```python
-nlp = spacy.load("en_core_web_md")  # make sure to use large model
+nlp = spacy.load("en_core_web_md")  # make sure to use large model to access word vectors
 ```
 **Top 10 most similar words**
 ```python
@@ -75,13 +75,8 @@ distances = ms[2]
 print(words)
 ```
 
-** Doc Similarity **
+**Doc Similarity**
 ```python
-nlp = spacy.load("en_core_web_md")  # make sure to use larger package!
-doc1 = nlp("I like salty fries and hamburgers.")
-doc2 = nlp("Fast food tastes very good.")
-
-# Similarity of two documents
 doc1 = nlp("I like salty fries and hamburgers.")
 doc2 = nlp("Fast food tastes very good.")
 print(doc1, "<->", doc2, doc1.similarity(doc2))
