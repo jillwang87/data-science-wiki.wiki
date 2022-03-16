@@ -8,6 +8,12 @@
 * SpanGroup 
 * Token
 
+# **Sentence Boundary Detection (SBD)
+```python
+for sent in doc.sents:
+ print(sent)
+```
+
 # **Doc**
 
 ```python
