@@ -29,7 +29,7 @@ doc = nlp(text)
 for token in doc:
     print (token.text, token.pos_, token.dep_)
 ```
-**Token Attributes**
+## Token Attributes
 * .text [Verbatim text content.]
 * .head [The syntactic parent, or “governor”, of this token.]
 * .left_edge [The leftmost token of this token’s syntactic descendants.]
@@ -42,7 +42,7 @@ for token in doc:
 * .dep_ [Syntactic dependency relation.]
 * .lang_ [Language of the parent document’s vocabulary.]
 
-Visual
+## Visual
 ```python
 from spacy import displacy
 displacy.render(sentence1, style="dep")
@@ -54,7 +54,7 @@ displacy.render(sentence1, style="dep")
 for ent in doc.ents:
     print (ent.text, ent.label_)
 ```
-Visual
+## Visual
 ```python
 from spacy import displacy
 displacy.render(doc, style="ent")
@@ -64,7 +64,7 @@ displacy.render(doc, style="ent")
 ```python
 nlp = spacy.load("en_core_web_md")  # make sure to use large model to access word vectors
 ```
-**Top 10 most similar words**
+## Top 10 most similar words
 ```python
 your_word = "dog"
 
@@ -75,14 +75,14 @@ distances = ms[2]
 print(words)
 ```
 
-**Doc Similarity**
+## Doc Similarity
 ```python
 doc1 = nlp("I like salty fries and hamburgers.")
 doc2 = nlp("Fast food tastes very good.")
 print(doc1, "<->", doc2, doc1.similarity(doc2))
 ```
 
-**Similarity of two tokens (words)**
+## Similarity of two tokens (words)
 ```python
 french_fries = doc1[2:4]
 burgers = doc1[5]
@@ -90,7 +90,7 @@ print(french_fries, "<->", burgers, french_fries.similarity(burgers))
 ```
 
 # Pipelines
-**Attribute Rulers**
+## Attribute Rulers
 * Dependency Parser
 * EntityLinker
 * EntityRecognizer
