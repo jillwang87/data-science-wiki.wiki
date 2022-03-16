@@ -89,6 +89,28 @@ burgers = doc1[5]
 print(french_fries, "<->", burgers, french_fries.similarity(burgers))
 ```
 
+# Pipelines
+**Attribute Rulers**
+*     Dependency Parser
+*     EntityLinker
+*     EntityRecognizer
+*     EntityRuler
+*     Lemmatizer
+*     Morpholog
+*     SentenceRecognizer
+*     Sentencizer
+*     SpanCategorizer
+*     Tagger
+*     TextCategorizer
+*     Tok2Vec
+*     Tokenizer
+*     TrainablePipe
+*     Transformer
+
+```python
+nlp = spacy.blank("en")
+nlp.add_pipe("sentencizer")
+```
 
 Source: Mattingly, William. Introduction to spaCy 3, 2021 (1st ed.). spacy.pythonhumanities.com.
 
