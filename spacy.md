@@ -20,7 +20,7 @@ doc = nlp(text)
 **Accessing tokens within doc**
 ```python
 for token in doc:
-print(token)
+    print(token)
 ```
 
 
