@@ -11,7 +11,8 @@
 # **Sentence Boundary Detection (SBD)
 ```python
 for sent in doc.sents:
- print(sent)
+    print(sent)
+sent1 = list(doc.sents)[0] # sents attribute is a generator
 ```
 
 # **Doc**
@@ -28,6 +29,7 @@ doc = nlp(text)
 for token in doc:
     print(token)
 ```
+
 
 
 
