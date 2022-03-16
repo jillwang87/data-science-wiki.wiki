@@ -107,9 +107,11 @@ print(french_fries, "<->", burgers, french_fries.similarity(burgers))
 * TrainablePipe
 * Transformer
 
+## Create a custom pipelines
 ```python
-nlp = spacy.blank("en")
-nlp.add_pipe("sentencizer")
+nlp = spacy.blank("en") # create a blank model
+nlp.add_pipe("sentencizer") # add a pipe
+nlp2.analyze_pipes() # analyze pipeline
 ```
 
 Source: Mattingly, William. Introduction to spaCy 3, 2021 (1st ed.). spacy.pythonhumanities.com.
