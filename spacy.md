@@ -24,7 +24,7 @@ doc = nlp(text)
 ```
 
 # Token
-**Accessing tokens within doc**
+## Accessing tokens within doc
 ```python
 for token in doc:
     print (token.text, token.pos_, token.dep_)
