@@ -116,3 +116,6 @@ nlp2.analyze_pipes() # analyze pipeline
 
 Source: Mattingly, William. Introduction to spaCy 3, 2021 (1st ed.). spacy.pythonhumanities.com.
 
+
+Useful Tutorial Links:
+https://www.dataquest.io/blog/tutorial-text-classification-in-python-using-spacy/
