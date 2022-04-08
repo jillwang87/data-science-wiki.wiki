@@ -26,10 +26,13 @@ Adding the following as a base class
 # Pipelines
 Import
 
-`from sklearn.pipeline import Pipeline`
+```python
+from sklearn.pipeline import Pipeline
+```
 
 sample
-```
+```python
 pipeline = Pipeline([
+
 
 
