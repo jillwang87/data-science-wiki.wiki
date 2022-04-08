@@ -6,4 +6,4 @@ Implement the following three methods
 
 Adding the following as a base class
 * `TransformerMixin`: getting fit_transform() for free as long as fit() and transform() are defined
-* `BaseEstimator`
+* `BaseEstimator`: avoid *args and **kargs
