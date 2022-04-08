@@ -16,8 +16,9 @@ Implement the following three methods
 * `fit_transform()`
 
 Import
-
-`from sklearn.base import BaseEstimator, TransformerMixin`
+```python
+from sklearn.base import BaseEstimator, TransformerMixin
+```
 
 Adding the following as a base class
 * `TransformerMixin`: getting fit_transform() for free as long as fit() and transform() are defined
@@ -34,6 +35,12 @@ from sklearn.pipeline import Pipeline
 sample
 ```python
 pipeline = Pipeline([
+    ('imputer', SimpleImputer(strategy="median")),
+    ...
+])
+```
+
+
 
 
 
