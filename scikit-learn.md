@@ -101,6 +101,6 @@ grid_search = GridSearchCV(forest_reg, param_grid, cv=5,
                            return_train_score=True)
 grid_search.fit(X, y)
 ```
-Explaination: param_grid tells scikit-learn to first evaluate all 3 * 4 = 12 combinations of the hyperparameter values in the first dictionary, then try all 2 * 3 = 6 combinations of hyperparameter values in the second dictionary. In the end the grid_search will explore 12 + 6 = 18 combinations of hyperparmeter values. 
+Explaination: param_grid tells scikit-learn to first evaluate all 3 * 4 = 12 combinations of the hyperparameter values in the first dictionary, then try all 2 * 3 = 6 combinations of hyperparameter values in the second dictionary. In the end, the grid_search will explore 12 + 6 = 18 combinations of hyperparmeter values. 
 
 
