@@ -85,4 +85,10 @@ load_model = joblib.load("model.pkl")
 Notes: you could use python's pickle module, but `sklearn.externals.joblib` is more efficient at serializing large NumPy arrays
 
 
+# Hyperparameter Tuning
+* Grid Search
+```python
+from sklearn.model_selection import GridSearchCV
+```
+
 
