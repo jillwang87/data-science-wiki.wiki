@@ -5,6 +5,7 @@ Implement the following three methods
 * `fit_transform()`
 
 Import
+
 `from sklearn.base import BaseEstimator, TransformerMixin`
 
 Adding the following as a base class
