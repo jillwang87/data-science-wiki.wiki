@@ -1,8 +1,9 @@
 # Feature Scaling
 
 Import
-
-`from sklearn.preprocessing import StandardScaler, MinMaxScalar`
+```python
+from sklearn.preprocessing import StandardScaler, MinMaxScalar
+```
 
 * Min-max scaling (normalization): MinMaxScaler()
 * Standardization: StandardScalar()
