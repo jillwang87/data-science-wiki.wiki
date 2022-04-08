@@ -38,6 +38,7 @@ pipeline = Pipeline([
     ('imputer', SimpleImputer(strategy="median")),
     ...
 ])
+transformed_df = pipeline.fit_transform(df)
 ```
 
 
