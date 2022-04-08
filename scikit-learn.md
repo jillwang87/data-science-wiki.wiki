@@ -13,5 +13,12 @@ Adding the following as a base class
 * `BaseEstimator`: avoid *args and **kargs to get two extra methods get_params() and set_params() that is useful for automatic hyperparameter tuning
 
 # Feature Scaling
+
+Import
+
+`from sklearn.preprocessing import StandardScaler, MinMaxScalar`
+
 * Min-max scaling (normalization): MinMaxScaler()
-* 
+* Standardization: StandardScalar()
+
+
