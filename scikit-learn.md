@@ -24,6 +24,21 @@ Adding the following as a base class
 * `TransformerMixin`: getting fit_transform() for free as long as fit() and transform() are defined
 * `BaseEstimator`: avoid *args and **kargs to get two extra methods get_params() and set_params() that is useful for automatic hyperparameter tuning
 
+Sample
+
+```python
+class CustomTransformer(BaseEstimator, TransformerMixin):
+    def __init__(self, variable=True):
+        self.variable = variable
+    def fit(self, X, y=None)
+        return self
+    def transform(self, X, y=None)
+        ...
+        return ...
+custom_transformer = CustomTransformer(variable=False)
+transformed_column1 = custom_transformer.transform(df.column1)
+```
+
 
 # Pipelines
 Import
