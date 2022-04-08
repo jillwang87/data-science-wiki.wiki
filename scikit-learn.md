@@ -1,3 +1,12 @@
+# Categorical Features Transformation
+Import
+```python
+from sklearn.preprocessing import OrdinalEncoder, OneHotEncoder
+```
+
+* Ordinal Encoder: Works only for when there are clear ordering of the categories, for instance, "bad", "average", "good", "excellent"
+* One Hot Encoder: output is a SciPy sparse matrix as this is more computationally efficient when there exist thousands of categories
+
 # Feature Scaling
 
 Import
