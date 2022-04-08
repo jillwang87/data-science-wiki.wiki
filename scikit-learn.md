@@ -73,7 +73,16 @@ scores = cross_val_score(model, X, y, scoring="neg_mean_squared_error", cv=10)
 ```
 note: Scikit-Learn's CV features expect a utility function (greater is better) rather than a cost function (lower is better), hence the negative MSE
 
+# Saving Model
 
+Import
+```python 
+from sklearn.externals import joblib
+joblib.dump(model, "model.pkl")
+# load
+load_model = joblib.load("model.pkl")
+```
+Notes: you could use python's pickle module, but `sklearn.externals.joblib` is more efficient at serializing large NumPy arrays
 
 
 
