@@ -111,5 +111,15 @@ Explaination: param_grid tells scikit-learn to first evaluate all 3 * 4 = 12 com
 
 * Randomized Search: More control over the computing budget you want to allocate to hyperparameter search by setting the number of iterations
 
+# Others
+* Clone
+Construct a new unfitted estimator with the same parameters.
 
+Clone does a deep copy of the model in an estimator without actually copying attached data. It returns a new estimator with the same parameters that has not been fitted on any data.
+```
+sgd_clf = SGDClassifier(random_state=0)
+from sklearn.base import clone
+sgd_clf.fit(X, y)
+cloned_sgd_clf = clone(sgd_clf)
+```
 
