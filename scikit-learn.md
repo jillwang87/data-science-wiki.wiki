@@ -74,7 +74,7 @@ scores = cross_val_score(model, X, y, scoring="neg_mean_squared_error", cv=10)
 note: Scikit-Learn's CV features expect a utility function (greater is better) rather than a cost function (lower is better), hence the negative MSE
 
 
-Custom CV
+## Custom CV
 
 ```python
 from sklearn.model_selection import StratifiedKFold
