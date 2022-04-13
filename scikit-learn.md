@@ -116,7 +116,7 @@ Explaination: param_grid tells scikit-learn to first evaluate all 3 * 4 = 12 com
 Construct a new unfitted estimator with the same parameters.
 
 Clone does a deep copy of the model in an estimator without actually copying attached data. It returns a new estimator with the same parameters that has not been fitted on any data.
-```
+```python
 sgd_clf = SGDClassifier(random_state=0)
 from sklearn.base import clone
 sgd_clf.fit(X, y)
