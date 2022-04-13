@@ -66,7 +66,7 @@ transformed_df = pipeline.fit_transform(df)
 ```
 
 # Evaluation
-
+## sklearn built-in CV
 ```python
 from sklearn.model_selection import cross_val_score
 scores = cross_val_score(model, X, y, scoring="neg_mean_squared_error", cv=10)
