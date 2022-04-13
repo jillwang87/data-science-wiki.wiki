@@ -73,6 +73,29 @@ scores = cross_val_score(model, X, y, scoring="neg_mean_squared_error", cv=10)
 ```
 note: Scikit-Learn's CV features expect a utility function (greater is better) rather than a cost function (lower is better), hence the negative MSE
 
+
+Custom CV
+
+```python
+from sklearn.model_selection import StratifiedKFold
+from sklearn.linear_model import SGDClassifier
+from sklearn.base import clone
+from sklearn.metrics import roc_auc_score
+sgd_clf = SGDClassifier(random_state=0)
+skfolds = StratifiedKFold(n_splits=5, random_state=0)
+
+for train_index, test_index in skfolds.split(X_train, y_train):
+    clone_clf = clone(sgd_clf)
+    X_train_folds = X_train[train_index]
+    y_train_folds = y_train[train_index]
+    X_test_fold = X_train[test_index]
+    y_test_fold = y_train[test_index]
+    
+    clone_clf.fit(X_train_folds, y_train_folds)
+    y_pred = clone_clf.predict(X_test_fold)
+    auc = roc_auc_score(y_test_fold, y_pred)
+    print(auc)
+    
 # Saving Model
 
 Import
