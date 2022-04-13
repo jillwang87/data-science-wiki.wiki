@@ -95,7 +95,8 @@ for train_index, test_index in skfolds.split(X_train, y_train):
     y_pred = clone_clf.predict(X_test_fold)
     auc = roc_auc_score(y_test_fold, y_pred)
     print(auc)
-    
+```
+
 # Saving Model
 
 Import
