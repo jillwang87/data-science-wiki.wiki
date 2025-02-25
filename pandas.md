@@ -3,6 +3,11 @@ All code below requires the package `pandas`
 import pandas as pd
 ```
 
+**create a DataFrame from a list of lists**
+```python
+pd.DataFrame(student_data, columns=['student_id', 'age'])
+```
+
 **get row `0` from pandas data frame `df`**
 ```python
 df.loc[0]
