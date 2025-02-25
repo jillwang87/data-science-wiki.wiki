@@ -14,7 +14,10 @@ student_data =
 ]
 pd.DataFrame(student_data, columns=['student_id', 'age'])
 ```
-
+**get the tuple of number of rows and number of columns**
+```python
+df.shape
+```
 **get row `0` from pandas data frame `df`**
 ```python
 df.loc[0]
