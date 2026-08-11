@@ -10,3 +10,4 @@ Process from [Youtube Video: Setup Python venv that allows different python depe
 Good read: 
 * [Conda: Myths and Misconceptions](https://jakevdp.github.io/blog/2016/08/25/conda-myths-and-misconceptions/)
 * [Get Started with Anaconda](https://learning.anaconda.com/courses/get-started-with-anaconda?souce=installation-success)
+* [Conda vs Pip](https://codesolid.com/conda-vs-pip/)
