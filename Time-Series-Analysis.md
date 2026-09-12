@@ -40,7 +40,7 @@ Do this to see if there is a correlation between Y and the lag feature. Lag feat
 from sklearn.linear_model import LinearRegression
 X = df.loc[:, ['time']]
 X.dropna(inplace=True) # drop missing values; we can also do backfilling
-Y = df.loc[:, ['response_var']]
+Y = df.loc[:, 'response_var']
 model = LinearRegression()
 model.fit(X,y)
 y_pred = pd.Series(model.predict(X), index=X.index)
