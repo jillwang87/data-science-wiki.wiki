@@ -22,7 +22,7 @@ df = pd.read_csv(path, index_col='date', parse_dates=['date'])
 Time-step features let you model time dependence. A series is time-dependent if its values can be predicted from the time they occurred.
 ```python
 import numpy as np
-df['time'] = np.arrange(len(df.index))
+df['time'] = np.arange(len(df.index))
 ```
 Note: numpy.arange() returns evenly spaced values within a given interval.
 
