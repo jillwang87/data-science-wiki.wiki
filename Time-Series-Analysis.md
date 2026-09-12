@@ -38,9 +38,9 @@ Do this to see if there is a correlation between Y and the lag feature. Lag feat
 ## Fitting a linear regression model with scikit-learn
 ```python
 from sklearn.linear_model import LinearRegression
-X = df.loc[:, ['time']]
+X = df.loc[:, ['time']] # all rows on multiple column labels, in this case only one
 X.dropna(inplace=True) # drop missing values; we can also do backfilling
-Y = df.loc[:, 'response_var']
+Y = df.loc[:, 'response_var'] # all rows on multiple column labels, on only one variable
 model = LinearRegression()
 model.fit(X,y)
 y_pred = pd.Series(model.predict(X), index=X.index)
