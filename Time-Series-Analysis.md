@@ -1,5 +1,6 @@
 # Basics
 ## Simple Linear Regression with Ordinary Least Squares
+One advantage linear regression has over more complicated algorithms is that the models it creates are explainable
 `target = weight_1 * feature_1 + weight_2 * feature_2 + ... + bias`
 
 ## Basic Terminology 
